@@ -6,7 +6,7 @@
 MultiCountryHRMS/
 ├── build.ps1                          <- automated build script
 ├── src/
-│   └── com/hrms/                      <- your MultiCountry code
+│   └── com/hrms/                      <- our MultiCountry code
 └── (Benefits_Administration cloned separately)
 ```
 
